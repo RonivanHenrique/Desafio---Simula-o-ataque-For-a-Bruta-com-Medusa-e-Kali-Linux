@@ -20,6 +20,7 @@ Força bruta em FTP:
 	Após a criação das Wordlists foi executado o comando “medusa -h 192.168.56.102 -U users.txt -P pass.txt -M ftp -t 6” para saber quais usuários estavam liberados para acesso a porta FTP, foi descoberto que o usuário “msfadmin” e senha “msfadmin” estavam disponíveis para acesso (7_user_ftp), efetuado testes de acesso com sucesso a porta FTP (8_ftp_sucess).
 
 Formulário Web (DVWA):
+
 	Utilizando a ferramenta “Medusa” do Kali Linux foi efetuado ataque de automação em formulário web na página “https://192.168.56.102/dvwa/login.php”,  (9_tela_login_DVWA). Com a página aberta foi acessado o modo desenvolvedor “F12”, na aba “Network” foi efetuado uma tentativa de acesso com um usuário desconhecido e assim poder visualizar os dados de login para configuração da ferramenta “Medusa”.
 	Durante a tentativa o navegador registrou uma navegação tipo “POST”, selecionado a navegação POST e na aba lateral foi selecionado a informação “Request”, onde detectamos que as informações do formulário necessárias para o ataque são: “username”, “password” e “Login” (10_dados_formulario).
 	Para esta versão da página DVWA foi necessário alterar o modo de segurança da página para “low” (11_dvwa_security), após a alteração foi verificado através do modo de desenvolvedor os cookies da página (12_cookies).
